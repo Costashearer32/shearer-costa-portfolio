@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shearer Costa | Professional Portfolio</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, sans-serif;
+}
+
+body{
+line-height:1.6;
+background:#f4f6f9;
+color:#333;
+}
+
+header{
+background:#1f4e79;
+color:white;
+text-align:center;
+padding:50px 20px;
+}
+
+header h1{
+font-size:2.5rem;
+}
+
+header p{
+margin-top:10px;
+}
+
+.container{
+width:90%;
+max-width:1100px;
+margin:auto;
+padding:40px 0;
+}
+
+section{
+background:white;
+margin-bottom:25px;
+padding:25px;
+border-radius:10px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+h2{
+color:#1f4e79;
+margin-bottom:15px;
+border-bottom:2px solid #1f4e79;
+padding-bottom:5px;
+}
+
+ul{
+padding-left:20px;
+}
+
+.job{
+margin-bottom:20px;
+}
+
+.job h3{
+color:#1f4e79;
+}
+
+.contact a{
+color:#1f4e79;
+text-decoration:none;
+}
+
+footer{
+text-align:center;
+background:#1f4e79;
+color:white;
+padding:20px;
+}
+
+.skill-list{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:10px;
+}
+
+.skill-item{
+background:#eef4fa;
+padding:10px;
+border-radius:6px;
+}
+
+@media(max-width:768px){
+header h1{
+font-size:2rem;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Shearer Costa</h1>
+<p>Warehouse Administrator | Export Support Professional</p>
+<p>📞 07438 285748 | 📧 costashearer32@gmail.com | 🇵🇹 Portuguese National</p>
+</header>
+
+<div class="container">
+
+<section>
+<h2>Professional Profile</h2>
+<p>
+Motivated and enthusiastic individual with strong interpersonal and
+organizational skills. Able to work effectively both independently
+and as part of a team while managing multiple tasks efficiently.
+Quick to learn new systems and processes, with a positive attitude
+and strong work ethic. Looking to build a successful career in a
+challenging and growth-oriented role.
+</p>
+</section>
+
+<section>
+<h2>Key Skills</h2>
+
+<div class="skill-list">
+<div class="skill-item">Time Management & Organisation</div>
+<div class="skill-item">Strong Work Ethic</div>
+<div class="skill-item">Problem Solving</div>
+<div class="skill-item">Critical Thinking</div>
+<div class="skill-item">Communication</div>
+<div class="skill-item">Digital Literacy</div>
+</div>
+</section>
+
+<section>
+<h2>Employment History</h2>
+
+<div class="job">
+<h3>Warehouse Administrator | CEVA Logistics</h3>
+<p><strong>June 2025 – Present</strong></p>
+
+<ul>
+<li>Managed inventory records and maintained accurate stock data within WMS.</li>
+<li>Processed inbound and outbound shipments.</li>
+<li>Generated operational reports and monitored warehouse KPIs.</li>
+<li>Coordinated with customers, transport providers, and warehouse teams.</li>
+<li>Ensured compliance with company procedures and health & safety regulations.</li>
+</ul>
+</div>
+
+<div class="job">
+<h3>Export Support | CEVA Logistics</h3>
+
+<ul>
+<li>Managed export shipments using CargoWise and Warehouse Management Systems.</li>
+<li>Created CSD and export documentation.</li>
+<li>Used EDI systems for shipment communication.</li>
+<li>Prepared invoices, packing lists, and transport documents.</li>
+<li>Monitored shipment progress and provided customer updates.</li>
+<li>Supported inventory control and stock investigations.</li>
+<li>Maintained customs and regulatory compliance.</li>
+</ul>
+</div>
+
+</section>
+
+<section>
+<h2>Education</h2>
+
+<h3>Higher Secondary Certificate (Electronics)</h3>
+<p>Guardian Angel Higher Secondary</p>
+<ul>
+<li>Electronic circuits and components</li>
+<li>Technical fundamentals</li>
+<li>Practical and theoretical electronics knowledge</li>
+</ul>
+
+<br>
+
+<h3>Information Technology Course</h3>
+<p>Uxbridge College</p>
+<ul>
+<li>Website Development</li>
+<li>Scratch Programming</li>
+<li>Microsoft Office Applications</li>
+<li>Internet & Email Management</li>
+</ul>
+
+<br>
+
+<h3>Computer Course Certificate</h3>
+<ul>
+<li>Computer Fundamentals</li>
+<li>Microsoft Word</li>
+<li>Microsoft Excel</li>
+<li>Microsoft PowerPoint</li>
+</ul>
+
+</section>
+
+<section>
+<h2>Technical Skills</h2>
+
+<div class="skill-list">
+<div class="skill-item">Microsoft Office Suite</div>
+<div class="skill-item">CargoWise</div>
+<div class="skill-item">Warehouse Management Systems (WMS)</div>
+<div class="skill-item">Electronic Data Interchange (EDI)</div>
+<div class="skill-item">Inventory Control & Stock Management</div>
+<div class="skill-item">Export Documentation</div>
+<div class="skill-item">Freight Forwarding Systems</div>
+<div class="skill-item">Internet & Email Management</div>
+</div>
+
+</section>
+
+<section class="contact">
+<h2>Contact Information</h2>
+
+<p><strong>Name:</strong> Shearer Costa</p>
+<p><strong>Phone:</strong> 07438 285748</p>
+<p><strong>Email:</strong>
+<a href="mailto:costashearer32@gmail.com">
+costashearer32@gmail.com
+</a>
+</p>
+<p><strong>Nationality:</strong> Portuguese</p>
+</section>
+
+<section>
+<h2>References</h2>
+<p>Available upon request.</p>
+</section>
+
+</div>
+
+<footer>
+<p>&copy; 2026 Shearer Costa | Professional Portfolio</p>
+</footer>
+
+</body>
+</html>
